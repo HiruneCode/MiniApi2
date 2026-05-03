@@ -1,0 +1,41 @@
+@MiniApi2_HostAddress = http://localhost:5062
+
+GET {{MiniApi2_HostAddress}}/api/tasks
+Accept: application/json
+
+###
+
+GET {{MiniApi2_HostAddress}}/api/tasks/1
+Accept: application/json
+
+###
+
+GET {{MiniApi2_HostAddress}}/api/tasks/completed
+Accept: application/json
+
+###
+
+POST {{MiniApi2_HostAddress}}/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Learn ASP.NET Core",
+  "description": "Minimal API"
+}
+
+###
+
+PUT {{MiniApi2_HostAddress}}/api/tasks/1
+Content-Type: application/json
+
+{
+  "title": "Learn ASP.NET Core",
+  "description": "Minimal API and Swagger",
+  "isCompleted": true
+}
+
+###
+
+DELETE {{MiniApi2_HostAddress}}/api/tasks/1
+
+###
